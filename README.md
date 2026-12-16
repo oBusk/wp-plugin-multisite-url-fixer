@@ -8,6 +8,14 @@ The original plugin appends `/wp` to `siteurl` only for `is_main_site() || is_su
 
 This fork adds a check comparing the current site's domain against the network's domain. When they differ (domain-mapped site), `/wp` is appended regardless of install mode.
 
+## Requirements
+
+- WordPress multisite in a subdirectory install, with domain-mapped sites
+- PHP 8.4 or newer
+- [Bedrock](https://roots.io/bedrock/) or another Composer-managed WordPress setup with [`composer/installers`](https://github.com/composer/installers) (handles the `wordpress-muplugin` install type)
+
+Used in production with WordPress 7.2 and PHP 8.4.
+
 ## Installation
 
 Add the repository to your `composer.json`:
